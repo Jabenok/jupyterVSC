@@ -1,0 +1,12 @@
+[
+    {
+        "id": "1",
+        "name": "Ivan",
+        "city": "Moscow"
+    },
+    {
+        "id": "2",
+        "name": "Anna",
+        "city": "Berlin"
+    }
+]

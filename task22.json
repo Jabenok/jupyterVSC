@@ -1,0 +1,14 @@
+{
+    "user_id": 42,
+    "username": "coder_pro",
+    "is_active": true,
+    "skills": [
+        "Python",
+        "Data Science",
+        "Git"
+    ],
+    "profile": {
+        "city": "Санкт-Петербург",
+        "age": 25
+    }
+}
